@@ -20,5 +20,14 @@
 
 ### Достижения
 
-- **2026 · [Диплом I степени](assets/certificates/statistics-olympiad-2026-1st-degree.pdf)** — XVI Всероссийская студенческая олимпиада по статистике, командный результат РГЭУ (РИНХ).
-- **2025 · [2-е командное место](assets/certificates/ufa-statistics-olympiad-2025-2nd-place.pdf)** — IV Всероссийская олимпиада «Методы и инструменты современной статистики».
+2026
+
+- **[1-е место · командный зачёт](assets/certificates/statistics-olympiad-2026-1st-degree.pdf)** — — XVI Всероссийская студенческая олимпиада по статистике, продвинутый уровень.
+
+- **[2-е место · индивидуальный этап](assets/certificates/ufa-statistics-olympiad-2026-individual-2nd-place.pdf)** — V Международная олимпиада «Методы и инструменты современной статистики» (Уфа).
+
+- **[3-е место · командный этап](assets/certificates/ufa-statistics-olympiad-2026-team-3rd-place.pdf)** — та же олимпиада, команда «Сарима».
+
+2025
+
+- **[2-е место · командный этап](assets/certificates/ufa-statistics-olympiad-2025-2nd-place.pdf)** — IV Всероссийская олимпиада «Методы и инструменты современной статистики» (Уфа), команда «Сигма-бойцы».
